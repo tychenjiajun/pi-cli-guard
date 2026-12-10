@@ -1,6 +1,6 @@
 {
   "name": "pi-cli-guard",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "type": "module",
   "description": "Pi extension that rewrites the agent's bash to the modern toolchain: grep/egrep/fgrep → rg (ripgrep), find → fd (conservative whitelist) — applied at the tool_call event, so it composes with other bash extensions",
   "main": "src/index.ts",
@@ -88,12 +88,12 @@
     "@earendil-works/pi-coding-agent": "*"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "^1.6.0",
+    "@earendil-works/pi-coding-agent": "^1.9.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "unbash": "^6.0.5"
+    "unbash": "^6.0.6"
   },
   "packageManager": "pnpm@12.6.0"
 }
